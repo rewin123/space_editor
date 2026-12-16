@@ -36,8 +36,10 @@ Getting Started
 To run the editor, use the following command:
 > cargo run
 
-To run platformer example, use the following command:
-> cargo run run --example platformer --features bevy_xpbd_3d
+To run an example, use the following command:
+> cargo run --example space_example
+
+Available examples: `custom_editor_tab`, `custom_event`, `gltf_unpack_example`, `loading_test`, `space_example`, `spawn_prefab`.
 
 ## Usage
 
